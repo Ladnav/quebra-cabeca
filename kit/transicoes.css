@@ -1,0 +1,11 @@
+/* Só o que o movimento precisa. Cor, letra e espaço são do projeto. */
+.tr-palco { position: relative; overflow: hidden; }
+.tr-tela { position: absolute; inset: 0; overflow: auto; transform-origin: 0 0; }
+.tr-tela[hidden] { display: none; }
+.tr-camada { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10; }
+.tr-palavra, .tr-letra { display: inline-block; }
+.tr-palavra { white-space: nowrap; }
+.tr-lido { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.tr-objeto { cursor: grab; user-select: none; -webkit-user-select: none; }
+.tr-objeto.tr-puxa { cursor: grabbing; }
+.tr-tela [tabindex="-1"]:focus { outline: none; } /* Título que só recebe o foco para o leitor de tela. */

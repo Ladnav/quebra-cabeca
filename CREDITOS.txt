@@ -1,0 +1,4 @@
+Gravações do Freesound, licença CC0:
+- "puzzle pieces.wav", de esperar (170775): sons/montar.wav e sons/peca-*.wav
+- páginas virando, de esperri (119127) e LilMati (397548): sons/abrir.wav e sons/voltar.wav
+- marimba, de CVLTIV8R (802801): kit/madeira.js
